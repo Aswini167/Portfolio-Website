@@ -1,0 +1,157 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Personal Portfolio</title>
+
+<style>
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Arial, sans-serif;
+}
+
+body{
+    line-height:1.6;
+    scroll-behavior:smooth;
+}
+
+/* Header */
+header{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    padding:15px 30px;
+    border-bottom:1px solid #ccc;
+}
+
+header nav a{
+    text-decoration:none;
+    color:black;
+    margin-left:15px;
+}
+
+/* Sections */
+section{
+    padding:60px 20px;
+    text-align:center;
+    border-bottom:1px solid #eee;
+}
+
+/* Button */
+.btn{
+    display:inline-block;
+    margin-top:20px;
+    padding:8px 20px;
+    border:1px solid black;
+    text-decoration:none;
+    color:black;
+}
+
+.btn:hover{
+    color:darkgreen;
+    background:lightblue;
+}
+
+/* Skills & certification boxes */
+.box-container{
+    display:flex;
+    justify-content:center;
+    flex-wrap:wrap;
+    margin-top:20px;
+}
+
+.box{
+    border:1px solid black;
+    padding:10px 20px;
+    margin:10px;
+}
+
+/* Footer */
+footer{
+    text-align:center;
+    padding:15px;
+}
+
+/* Responsive */
+@media(max-width:768px){
+    header{
+        flex-direction:column;
+    }
+    header nav{
+        margin-top:10px;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<!-- HEADER -->
+<header>
+    <h2>WELCOME TO MY WEBSITE</h2>
+    <nav>
+        <a href="#home">Home</a>
+        <a href="#about">About Me</a>
+        <a href="#skills">Skills</a>
+        <a href="#contact">Contact</a>
+    </nav>
+</header>
+
+<!-- HOME -->
+<section id="home">
+    <h1>Hello, I'm Aswini V</h1>
+    <p>Department: Information Technology</p>
+    <p>College: Bannari Amman Institute of Technology,Sathyamangalam</p>
+
+    <br>
+    <a href="#about" class="btn">About Me</a>
+</section>
+
+<!-- ABOUT ME -->
+<section id="about">
+    <h2>About Me</h2>
+    <p>
+        I am an Second Year IT student .
+        I am learning HTML & CSS and interested in web development.
+    </p>
+
+    <a href="#skills" class="btn">View Skills</a>
+</section>
+
+<!-- SKILLS & CERTIFICATIONS -->
+<section id="skills">
+    <h2>Skills</h2>
+
+    <div class="box-container">
+        <div class="box">Basic python</div>
+        <div class="box">Basic Networking</div>
+        <div class="box">C Programming</div>
+        
+    </div>
+
+    <h2 style="margin-top:30px;">Certifications</h2>
+
+    <div class="box-container">
+        <div class="box">oracle certified</div>
+        <div class="box">techno hacks</div>
+    </div>
+
+    <a href="#contact" class="btn">Contact Details</a>
+</section>
+
+<!-- CONTACT -->
+<section id="contact">
+    <h2>Contact Details</h2>
+    <p>Email: aswiniv@gmail.com</p>
+    <p>Phone: +91 xxxxxxxxx</p>
+</section>
+
+<footer>
+    <p>© 2025 aswini</p>
+</footer>
+
+</body>
+</html>
